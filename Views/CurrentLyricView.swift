@@ -12,7 +12,7 @@ struct CurrentLyricView: View {
     let progress: Double
 
     var currentLine: String {
-        lyrics.last(where: { $0.time <= progress + 0.5 })?.text ?? "..."
+        lyrics.last(where: { $0.time <= progress })?.text ?? "..."
     }
 
     var body: some View {
